@@ -2,6 +2,9 @@ import os
 from flask import Flask, render_template
 from config import Config
 from utils.database import db, login_manager
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def create_app(config_class=Config):
